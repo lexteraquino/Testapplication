@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="maatrix_form.exe" version="1.0.0.151" publicKeyToken="40e68db0d27c9735" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="maatrix_form" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="maatrix_form.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the 
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward 
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="maatrix_form.exe" size="5125120">
+      <assemblyIdentity name="maatrix_form" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>gD0zghHmbPn309t4YioWFGJDlXx0yJNhwglzWCAh8SY=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="maatrix_form.exe.config" size="536">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>XaAGRh4FKAuZZ1B3Ua+TCOxfWWE/UkUe84QWyqrtt24=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=AE\NOLLYBOY.LOPEZ" issuerKeyHash="35ae3fd3d57a6e703a9689e51260744b1304797d" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>9mDS0XH5Z79dy02idm+qEXlYYffDiAc7/mxp7PM2BJk=</DigestValue></Reference></SignedInfo><SignatureValue>dhyA2KToSuVB0uzBzxoEPcOxmDhCQRx0B55FlNIbwPy8ndCNzRAwjpmCM0FCp8fhMmoSA5Cz4YmrauhA7lGmACnpp5FC55KKxloHF2Old6GV5iNo07zBA0/juP0rMSv99UGmATbcSreWmEgP8SdyB5SAxiToPSj4iRoiGWocpH4=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>s90j5DbPCH9MHVBsoVEPK7o15KqBZFVyuITnUyxKV+4Qet87ZWeCk8I9hsDPjS9QctUBXGwFrs1ws+ir0/bUi+6yIecExXWNGgVwLh5EBxIp0flZAFW5rjyW55UNNStVxlV9JSv7yq49eD4CRQo+uF2AxHArucHM2LzzT13X7zU=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="990436f3ec696cfe3b0788c3f761587911aa6f76a24dcb5dbf67f971d1d260f6" Description="" Url=""><as:assemblyIdentity name="maatrix_form.exe" version="1.0.0.151" publicKeyToken="40e68db0d27c9735" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=AE\NOLLYBOY.LOPEZ</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>lvV2w46gKznPselpCO9Lvx8L00EhKeakYwC47G4pprk=</DigestValue></Reference></SignedInfo><SignatureValue>l3QPJc0Auw9nR8hzZbjOgnJX7Tcsn2DGQMgd5a34gQHMAoKwFUL62vXpPEAuZJx7XvbvcghN2wMi1wv66nUoVQLiBIm+zk/DtmojYyhk8U3xpC378Rh/jGC24vLO363Cip6XhYwzMZ8D7S+nRifdfFOyBb0r07E0XQxyLhyDpBk=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>s90j5DbPCH9MHVBsoVEPK7o15KqBZFVyuITnUyxKV+4Qet87ZWeCk8I9hsDPjS9QctUBXGwFrs1ws+ir0/bUi+6yIecExXWNGgVwLh5EBxIp0flZAFW5rjyW55UNNStVxlV9JSv7yq49eD4CRQo+uF2AxHArucHM2LzzT13X7zU=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB3TCCAUagAwIBAgIQbafc4AoHCbBOhpHPAJ5KXDANBgkqhkiG9w0BAQsFADAtMSswKQYDVQQDHiIAQQBFAFwATgBPAEwATABZAEIATwBZAC4ATABPAFAARQBaMB4XDTIyMDEwMzA2NTIyM1oXDTIzMDEwMzEyNTIyM1owLTErMCkGA1UEAx4iAEEARQBcAE4ATwBMAEwAWQBCAE8AWQAuAEwATwBQAEUAWjCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEAs90j5DbPCH9MHVBsoVEPK7o15KqBZFVyuITnUyxKV+4Qet87ZWeCk8I9hsDPjS9QctUBXGwFrs1ws+ir0/bUi+6yIecExXWNGgVwLh5EBxIp0flZAFW5rjyW55UNNStVxlV9JSv7yq49eD4CRQo+uF2AxHArucHM2LzzT13X7zUCAwEAATANBgkqhkiG9w0BAQsFAAOBgQAUo0u2oK4QoG4XaulWKugEDIGHiHH5F+TNd3dD8SNoVDNFkP23ZmM8TQL77fFKqWdWNz310AwWIP2CryQ1SLub+TV6qdBGKdNvw3w1o9NEkaxn1rQ/m4pGJQgd4CUucE2ieFmy1Dgqd0uBx2izO5lyQAS9q1J8TKn++SDss6/Eog==</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
